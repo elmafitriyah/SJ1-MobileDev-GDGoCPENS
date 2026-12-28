@@ -17,8 +17,15 @@ class Profil {
 }
 
 const profilUtama = Profil(
+<<<<<<< HEAD:lib/profil.dart
   nama: 'Wisam',
   programStudi: 'IT',
   semester: 5,
   minat: ['Mobile', 'Backend'],
+=======
+  nama: 'Elma',
+  programStudi: 'Bisnis Digital',
+  semester: 1,
+  minat: ['Data Analytics', 'Business', 'Technology'],
+>>>>>>> 3d97933 (Complete Study Jam 1 Mobile Flutter):profil_app/lib/profil.dart
 );
